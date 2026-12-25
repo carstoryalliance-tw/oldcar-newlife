@@ -296,6 +296,39 @@ footer a{color:var(--muted)}
     </div>
   </div>
 
+  <!-- 專案成果 -->
+  <div style="width:100%;margin-top:22px;background:linear-gradient(135deg,#1b2a20,#141a16);
+       border:1px solid #2f6b45;border-radius:18px;padding:26px 24px;">
+    <div style="display:inline-block;background:#2f9e5f;color:#fff;font-size:12px;font-weight:900;
+         letter-spacing:2px;padding:5px 14px;border-radius:20px;margin-bottom:14px;">專案圓滿完成</div>
+    <div style="font-size:24px;font-weight:900;color:#fff;line-height:1.5;margin-bottom:12px;">
+      車送上山了，物資也送到了。</div>
+    <div style="font-size:14.5px;color:#d6d9de;line-height:2;margin-bottom:18px;">
+      謝謝每一位贊助這個專案的朋友。<b style="color:#8fe0ab;">因為你們的捐助，這一次的專案可以圓滿結束落幕。</b><br>
+      四輪傳動的車找到了、整理好了，聖誕節那天把米、油、日用品和藥品送進了山區部落。
+      這支影片是專案的成果紀錄，由協會會員<b style="color:#fff;">魔技·諾幹</b>拍攝。
+    </div>
+
+    <div id="resultPlayer" data-vid="9JKhDs0csX0"
+         style="position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;
+         background:#000;cursor:pointer;">
+      <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/9JKhDs0csX0/maxresdefault.jpg"
+           alt="大人和小孩的聖誕節｜南投魚池神國教會專案"
+           style="width:100%;height:100%;object-fit:cover;display:block;">
+      <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
+        <span style="width:68px;height:68px;border-radius:50%;background:rgba(232,160,32,.92);
+              display:flex;align-items:center;justify-content:center;">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="#0d0d0d"><path d="M8 5v14l11-7z"/></svg>
+        </span>
+      </div>
+    </div>
+    <div style="margin-top:12px;font-size:12.5px;color:#9aa0a8;line-height:1.9;">
+      大人和小孩的聖誕節｜南投魚池神國教會專案　·　18:05　·　2026.12.25
+      　·　<a href="https://www.youtube.com/watch?v=9JKhDs0csX0" target="_blank" rel="noopener"
+             style="color:#e8a020;text-decoration:none;">在 YouTube 觀看 →</a>
+    </div>
+  </div>
+
   <div class="layout">
   <div class="main">
 
@@ -938,6 +971,22 @@ function applyPeriod(period, endDate) {
   if (f1) f1.style.display = 'none';
   if (s2) s2.style.display = 'none';
   if (steps) steps.style.display = 'none';
+  // 成果影片：點了才載入 iframe，不要一進頁面就拉 YouTube
+  (function () {
+    var p = document.getElementById('resultPlayer');
+    if (!p) return;
+    p.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube.com/embed/' + p.dataset.vid + '?autoplay=1&rel=0&modestbranding=1';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      f.allowFullscreen = true;
+      f.setAttribute('title', '南投魚池神國教會專案成果影片');
+      f.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:none';
+      p.innerHTML = '';
+      p.appendChild(f);
+    });
+  })();
+
   document.querySelectorAll('.btn-row .btn.primary, .act.give').forEach(function (el) {
     el.style.display = 'none';
   });
