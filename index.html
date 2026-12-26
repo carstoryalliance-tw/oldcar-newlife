@@ -317,8 +317,8 @@ nav #nav-home:hover,nav #nav-about:hover,nav #nav-members:hover,nav #nav-videos:
     <h2 style="font-size:clamp(22px,4vw,34px);font-weight:900;">足跡持續延伸</h2>
     <p style="font-size:14px;color:#666;line-height:1.8;margin-top:12px;">每一個標點，都是一個真實改變的故事<br>橘色是老車翻新個案，綠色是公益活動辦過的地方</p>
     <div style="margin-top:20px;display:inline-flex;align-items:center;gap:10px;background:rgba(232,160,32,.08);border:1px solid rgba(232,160,32,.3);border-radius:30px;padding:10px 24px;">
-      <span style="font-size:28px;font-weight:900;color:#e8a020;">3</span>
-      <span style="font-size:13px;color:#666;line-height:1.8;">已累積幫助<br><strong style="color:#1a1a2e;">個案 · 桃園 · 永和 · 宜蘭</strong></span>
+      <span style="font-size:28px;font-weight:900;color:#e8a020;">4</span>
+      <span style="font-size:13px;color:#666;line-height:1.8;">已累積幫助<br><strong style="color:#1a1a2e;">個案 · 桃園 · 永和 · 宜蘭 · 南投魚池</strong></span>
     </div>
   </div>
   <div style="display:flex;flex-direction:column;gap:24px;">
@@ -410,6 +410,15 @@ nav #nav-home:hover,nav #nav-about:hover,nav #nav-members:hover,nav #nav-videos:
     <div style="background:#ffffff;padding:16px 22px;display:flex;align-items:center;gap:12px;">
       <div style="background:#e8a020;color:#0a0b0f;font-size:9px;font-weight:900;padding:3px 10px;border-radius:10px;letter-spacing:1px;flex-shrink:0;">EP 03</div>
       <div><div style="font-size:16px;font-weight:900;margin-bottom:2px;">第三個案例｜宜蘭</div><div style="font-size:11px;color:#555;">OLD CAR × NEW LIFE</div></div>
+    </div>
+  </div>
+  <div style="border-radius:16px;overflow:hidden;margin-bottom:24px;border:1px solid rgba(232,160,32,.4);box-shadow:0 0 40px rgba(232,160,32,.08);">
+    <div style="position:relative;width:100%;aspect-ratio:16/9;background:#000;">
+      <iframe src="https://www.youtube.com/embed/9JKhDs0csX0" title="第四個案例" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="" style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;"></iframe>
+    </div>
+    <div style="background:#ffffff;padding:16px 22px;display:flex;align-items:center;gap:12px;">
+      <div style="background:#e8a020;color:#0a0b0f;font-size:9px;font-weight:900;padding:3px 10px;border-radius:10px;letter-spacing:1px;flex-shrink:0;">EP 04</div>
+      <div><div style="font-size:16px;font-weight:900;margin-bottom:2px;">第四個案例｜南投魚池</div><div style="font-size:11px;color:#555;">OLD CAR × NEW LIFE</div></div>
     </div>
   </div>
   <div style="text-align:center;margin-top:8px;">
@@ -989,7 +998,8 @@ class Component extends DCLogic {
     const CASES = [
       { lat: 24.9937, lng: 121.3010, ep: 'EP 01', loc: '桃園', title: '一家人因病而苦 希望回憶勇留存', sub: '1996年 LANCER 老車翻新', desc: '一個因病陷入困境的家庭，珍藏著一台承載無數回憶的1996年三菱Lancer。人車故事公益聯盟透過老車翻新，讓這台車重新上路，也讓這家人的希望得以延續。', vid: 'XT_F3p2LyaU?si=Huy5Br0R-wklOhNR' },
       { lat: 25.0128, lng: 121.5147, ep: 'EP 02', loc: '永和', title: '爸爸10年創業車 承載家的延伸', sub: '新北市永和區', desc: '爸爸用這台車打拼了十年，每一道刮痕都是家的重量。人車故事公益聯盟讓這台承載創業夢想的老車重新上路，也讓家的故事繼續延伸。', vid: '-d5XNS0wxlo?si=HOSsibGvmLUgxRvU' },
-      { lat: 24.7021, lng: 121.7378, ep: 'EP 03', loc: '宜蘭', title: '對父親的念想！讓25年老車重生', sub: '宜蘭縣', desc: '一台陪伴了二十五年的老車，承載著對父親最深的思念。人車故事公益聯盟讓這份跨越時間的情感，透過老車翻新得以延續傳承。', vid: 'UdIXadkrXTs?si=XOGKMQ_IdtrIMDju' }
+      { lat: 24.7021, lng: 121.7378, ep: 'EP 03', loc: '宜蘭', title: '對父親的念想！讓25年老車重生', sub: '宜蘭縣', desc: '一台陪伴了二十五年的老車，承載著對父親最深的思念。人車故事公益聯盟讓這份跨越時間的情感，透過老車翻新得以延續傳承。', vid: 'UdIXadkrXTs?si=XOGKMQ_IdtrIMDju' },
+      { lat: 23.8964, lng: 120.9361, ep: 'EP 04', loc: '南投魚池', title: '大人和小孩的聖誕節', sub: '基督教魚池神國復興教會 · 送物資上山的四輪傳動車', desc: '教會要把米、油、日用品和藥品送到部落與山區獨居長輩家門口，但山路陡、路況差，一般轎車上不去。協會替教會找了一台四輪傳動的中古車，由成員接力整理到能安全上山，聖誕節送了上去。這是協會 115～116 年度勸募的第 1 件個案，已圓滿完成。', vid: '9JKhDs0csX0' }
     ];
 
     // 公益活動地點（與個案不同色，滑過顯示名稱）
